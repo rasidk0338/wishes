@@ -1,0 +1,33 @@
+{
+  "name": "eid-mubarak-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Eid Mubarak Premium Landing Page",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "eid",
+    "mubarak",
+    "express",
+    "mongodb",
+    "mern",
+    "ramadan"
+  ],
+  "author": "@rasidkhan",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "mongoose": "^8.0.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

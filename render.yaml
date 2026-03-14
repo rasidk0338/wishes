@@ -1,0 +1,32 @@
+services:
+  # Backend API Service
+  - type: web
+    name: eid-mubarak-backend
+    env: node
+    region: oregon
+    plan: free
+    branch: main
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_URI
+        sync: false
+      - key: PORT
+        value: 5000
+    healthCheckPath: /
+    autoDeploy: true
+
+  # Frontend Static Site
+  - type: static
+    name: eid-mubarak-frontend
+    env: static
+    region: oregon
+    plan: free
+    branch: main
+    rootDir: frontend
+    buildCommand: npm install && npm run build
+    publishDir: dist
+    autoDeploy: true
